@@ -34,7 +34,7 @@ The study utilizes two independent numerical models to ensure that the findings 
 
 ### 1. Process Study Ocean Model (PSOM)
 
-* **Setup:** Configured with a bottom-intensified, laterally confined jet over sinusoidal topography.
+* **Setup:** Configured with a bottom-intensified, laterally confined jet over 1-D, sinusoidal topography. Zonally periodic simulations.
 
 * **Grid:** Terrain-following vertical discretization with 4 m resolution to align bottom cells with topography.
 
@@ -44,7 +44,7 @@ The study utilizes two independent numerical models to ensure that the findings 
 
 ### 2. MIT General Circulation Model (MITgcm)
 
-* **Setup:** Extends different lee-wave generation regimes with topographic Froude numbers $Fr_t$ ranging from 0.05 (linear) to 0.5 (weakly nonlinear).
+* **Setup:** Same as PSOM except being forced at the zonal open boundaries. Non-periodic simulations.
 
 * **Grid:** Employs a partially filled-cell representation to handle steeper topography.
 
@@ -54,15 +54,15 @@ The study utilizes two independent numerical models to ensure that the findings 
 
 ## Repository Structure
 
-* `/PSOM_leewaves` — Configuration files for lee waves over sinusoidal topography.
+* `/PSOM` — Configuration files for monochromatic lee waves over 1-D linear topography.
 
-* `/MITgcm_test9_mono` — Sensitivity tests for higher $Fr_t$ cases.
+* `/MITgcm` — Sensitivity tests for steeper topography extending from linear to weakly nonlinear topography.
 
 ---
 
 ## Contact
 
-**Yue Cynthia Wu**  
+**Yue Cynthia Wu**, Ph.D.
 Department of Naval Architecture and Marine Engineering  
 University of Michigan, Ann Arbor  
 
